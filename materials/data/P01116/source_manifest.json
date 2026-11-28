@@ -1,0 +1,36 @@
+{
+  "accession": "P01116",
+  "files": {
+    "alphamissense.csv": {
+      "derivation": "Downloaded bytes",
+      "retrieved_utc": "2026-11-28T04:49:58.415748+00:00",
+      "sha256": "c9c0017c93ddb1efa2d382c5f3d493ec0b2120f4d79c71f45898fff0b70bed10",
+      "source_url": "https://alphafold.ebi.ac.uk/files/AF-P01116-F1-aa-substitutions.csv"
+    },
+    "api_response.json": {
+      "derivation": "Downloaded bytes",
+      "retrieved_utc": "2026-11-28T04:49:58.415748+00:00",
+      "sha256": "269a704ded006be6eeff7a692eccbc128911ec6639b9e51416403bedeb3526a6",
+      "source_url": "https://alphafold.ebi.ac.uk/api/prediction/P01116"
+    },
+    "confidence.json": {
+      "derivation": "Downloaded bytes",
+      "retrieved_utc": "2026-11-28T04:49:58.415748+00:00",
+      "sha256": "8e7164eeaca7464e144d63ced58cc125c7af05da52f7433922d712fd59c19d74",
+      "source_url": "https://alphafold.ebi.ac.uk/files/AF-P01116-F1-confidence_v6.json"
+    },
+    "metadata.json": {
+      "derivation": "Selected canonical API record",
+      "retrieved_utc": "2026-11-28T04:49:58.415748+00:00",
+      "sha256": "f06f7bd3c09044a33045292a335a9650802aa7401eb82000cc2e8a091191a32c",
+      "source_url": "https://alphafold.ebi.ac.uk/api/prediction/P01116"
+    },
+    "model.pdb": {
+      "derivation": "Downloaded bytes",
+      "retrieved_utc": "2026-11-28T04:49:58.415748+00:00",
+      "sha256": "91d0235061e6ce0b08057c3742d5c899a99fbe38d2e1b5b6d54fa3029c54d34f",
+      "source_url": "https://alphafold.ebi.ac.uk/files/AF-P01116-F1-model_v6.pdb"
+    }
+  },
+  "retrieved_utc": "2026-11-28T04:49:58.415748+00:00"
+}

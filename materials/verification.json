@@ -1,0 +1,212 @@
+{
+  "python_version": "3.12.14",
+  "notebook_format": [
+    4,
+    5
+  ],
+  "execution_method": "Exact code cells executed sequentially in a new Python process, IPython HTML output captured. No actual Colab UI or Jupyter kernel was used.",
+  "code_cells_executed": 4,
+  "code_ast_parse": "passed",
+  "prepared_example_network_attempts": [],
+  "p53_matches_original_values": true,
+  "repeat_rows_identical": true,
+  "p53_rows": [
+    {
+      "accession": "P04637",
+      "variant": "R175H",
+      "am_pathogenicity": "0.9857",
+      "am_source_class": "LPath",
+      "wt_plddt": 96.62
+    },
+    {
+      "accession": "P04637",
+      "variant": "R248W",
+      "am_pathogenicity": "0.9968",
+      "am_source_class": "LPath",
+      "wt_plddt": 97.25
+    },
+    {
+      "accession": "P04637",
+      "variant": "G245S",
+      "am_pathogenicity": "0.9732",
+      "am_source_class": "LPath",
+      "wt_plddt": 94.81
+    },
+    {
+      "accession": "P04637",
+      "variant": "S96A",
+      "am_pathogenicity": "0.0705",
+      "am_source_class": "LBen",
+      "wt_plddt": 91.94
+    },
+    {
+      "accession": "P04637",
+      "variant": "S96H",
+      "am_pathogenicity": "0.5035",
+      "am_source_class": "Amb",
+      "wt_plddt": 91.94
+    }
+  ],
+  "kras_rows": [
+    {
+      "accession": "P01116",
+      "variant": "G12C",
+      "am_pathogenicity": "0.9975",
+      "am_source_class": "LPath",
+      "wt_plddt": 93.94
+    },
+    {
+      "accession": "P01116",
+      "variant": "G12D",
+      "am_pathogenicity": "0.9984",
+      "am_source_class": "LPath",
+      "wt_plddt": 93.94
+    },
+    {
+      "accession": "P01116",
+      "variant": "G13D",
+      "am_pathogenicity": "0.998",
+      "am_source_class": "LPath",
+      "wt_plddt": 94.06
+    },
+    {
+      "accession": "P01116",
+      "variant": "Q61H",
+      "am_pathogenicity": "0.9977",
+      "am_source_class": "LPath",
+      "wt_plddt": 79.12
+    }
+  ],
+  "reference_mismatch_rejected": "S175H: reference mismatch. Residue 175 is R.",
+  "missing_values_test": {
+    "method": "Temporary synthetic deletion fixture: removed R175H annotation and residue 175 confidence; updated fixture hashes. Original source files were not modified.",
+    "result": {
+      "accession": "P04637",
+      "variant": "R175H",
+      "am_pathogenicity": null,
+      "am_source_class": null,
+      "wt_plddt": null
+    },
+    "missing_as_none_not_zero": true
+  },
+  "second_protein_network_download": {
+    "method": "New lightweight download_snapshot fetched official API, confidence and AlphaMissense files; annotated four KRAS variants.",
+    "canonical_accession": "P01116",
+    "sequence_length": 189,
+    "rows": [
+      {
+        "accession": "P01116",
+        "variant": "G12C",
+        "am_pathogenicity": "0.9975",
+        "am_source_class": "LPath",
+        "wt_plddt": 93.94
+      },
+      {
+        "accession": "P01116",
+        "variant": "G12D",
+        "am_pathogenicity": "0.9984",
+        "am_source_class": "LPath",
+        "wt_plddt": 93.94
+      },
+      {
+        "accession": "P01116",
+        "variant": "G13D",
+        "am_pathogenicity": "0.998",
+        "am_source_class": "LPath",
+        "wt_plddt": 94.06
+      },
+      {
+        "accession": "P01116",
+        "variant": "Q61H",
+        "am_pathogenicity": "0.9977",
+        "am_source_class": "LPath",
+        "wt_plddt": 79.12
+      }
+    ],
+    "manifest": {
+      "accession": "P01116",
+      "retrieved_utc": "2026-11-28T04:54:40.243090+00:00",
+      "files": {
+        "metadata.json": {
+          "source_url": "https://alphafold.ebi.ac.uk/api/prediction/P01116",
+          "sha256": "f06f7bd3c09044a33045292a335a9650802aa7401eb82000cc2e8a091191a32c",
+          "retrieved_utc": "2026-11-28T04:54:40.243090+00:00",
+          "derivation": "Selected canonical API record"
+        },
+        "confidence.json": {
+          "source_url": "https://alphafold.ebi.ac.uk/files/AF-P01116-F1-confidence_v6.json",
+          "sha256": "8e7164eeaca7464e144d63ced58cc125c7af05da52f7433922d712fd59c19d74",
+          "retrieved_utc": "2026-11-28T04:54:40.243090+00:00",
+          "derivation": "Downloaded bytes"
+        },
+        "alphamissense.csv": {
+          "source_url": "https://alphafold.ebi.ac.uk/files/AF-P01116-F1-aa-substitutions.csv",
+          "sha256": "c9c0017c93ddb1efa2d382c5f3d493ec0b2120f4d79c71f45898fff0b70bed10",
+          "retrieved_utc": "2026-11-28T04:54:40.243090+00:00",
+          "derivation": "Downloaded bytes"
+        },
+        "api_response.json": {
+          "source_url": "https://alphafold.ebi.ac.uk/api/prediction/P01116",
+          "sha256": "269a704ded006be6eeff7a692eccbc128911ec6639b9e51416403bedeb3526a6",
+          "retrieved_utc": "2026-11-28T04:54:40.243090+00:00",
+          "derivation": "Downloaded bytes"
+        }
+      }
+    }
+  },
+  "supported_scope": "Single complete canonical human protein with official AFDB confidence and AlphaMissense data. Canonical p53 and KRAS verified.",
+  "ai_scope": "Uses released AI outputs. No training, new inference, mutant structure prediction, affinity calculation or phenotype cross-validation.",
+  "execution_log": [
+    {
+      "cell_index": 1,
+      "status": "passed",
+      "display_count": 0,
+      "stdout": "Prepared: p53 (P04637) and canonical KRAS (P01116).\nReleased predictions loaded; no model training or new inference.\n",
+      "stderr": ""
+    },
+    {
+      "cell_index": 3,
+      "status": "passed",
+      "display_count": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell_index": 5,
+      "status": "passed",
+      "display_count": 1,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell_index": 7,
+      "status": "passed",
+      "display_count": 0,
+      "stdout": "Saved variant_results.csv. In Colab: Files \u2192 variant_results.csv \u2192 Download.\n",
+      "stderr": ""
+    }
+  ],
+  "embedded_resource_sha256": "41703591cd711e54d7734cd7748a8904c4ea1089fde9eb074b4929c3ef864864",
+  "source_files": {
+    "stemcell_ai_beginner.py": "5d89345d82d05cb6abd5ed294ce9428cbda23a10527e0c46702c5ae2e674b869",
+    "download_afdb_snapshot.py": "a9046da6c739805312da96127fe6ab41d2aaa496c4e3d52bcc6f84c77ecd3029",
+    "classroom_display.py": "e7cd031b141697e8569fb33eff46d1ef69adffc23e923e2dedf51dd2ae42417b",
+    "data/P04637/metadata.json": "cbaf0367be47d25c7f95de9889624ac2ba45046fd43eea11a613c833c7e8aeed",
+    "data/P04637/confidence.json": "a63a6e43b6fed127c2f3839e45cdb9ad9b3fc6f3135febccf0e95f207c9fdb93",
+    "data/P04637/alphamissense.csv": "ad07bb5ea507288bdf5145dbb64d9b76eb699647dfe989e3918019107dce98b5",
+    "data/P04637/source_manifest.json": "0c2eaad0f6140257428068a4d583e11a1ef281549e6570448d64ea59683b896b",
+    "data/P01116/metadata.json": "f06f7bd3c09044a33045292a335a9650802aa7401eb82000cc2e8a091191a32c",
+    "data/P01116/confidence.json": "8e7164eeaca7464e144d63ced58cc125c7af05da52f7433922d712fd59c19d74",
+    "data/P01116/alphamissense.csv": "c9c0017c93ddb1efa2d382c5f3d493ec0b2120f4d79c71f45898fff0b70bed10",
+    "data/P01116/source_manifest.json": "aec27f071154d07b52d740f18d8b587e3735395ede9683b412c3dbb6072ad0c1"
+  },
+  "notebook_sha256": "97f59a6632e5550e0ed970432168fddbe026f2507a524e0132835ccf196a4ef5",
+  "unavailable_validation_packages": [
+    "nbformat",
+    "nbclient",
+    "nbconvert"
+  ],
+  "verification_limitations": "No actual browser-based Colab execution was performed; source and output checks do not establish biological predictive accuracy.",
+  "executed_notebook_sha256": "38a7c1cd2351a7803ccba66abc369d0cf26b95028e2545ba1c76667cabe670a9",
+  "documentation_only_migration": "Current notebook Markdown replaces host-specific resource links with classroom-page instructions. All four code cells are byte-for-byte unchanged from the locally executed notebook. No additional Colab execution was performed."
+}

@@ -1,0 +1,69 @@
+{
+  "p53": [
+    {
+      "accession": "P04637",
+      "variant": "R175H",
+      "am_pathogenicity": "0.9857",
+      "am_source_class": "LPath",
+      "wt_plddt": 96.62
+    },
+    {
+      "accession": "P04637",
+      "variant": "R248W",
+      "am_pathogenicity": "0.9968",
+      "am_source_class": "LPath",
+      "wt_plddt": 97.25
+    },
+    {
+      "accession": "P04637",
+      "variant": "G245S",
+      "am_pathogenicity": "0.9732",
+      "am_source_class": "LPath",
+      "wt_plddt": 94.81
+    },
+    {
+      "accession": "P04637",
+      "variant": "S96A",
+      "am_pathogenicity": "0.0705",
+      "am_source_class": "LBen",
+      "wt_plddt": 91.94
+    },
+    {
+      "accession": "P04637",
+      "variant": "S96H",
+      "am_pathogenicity": "0.5035",
+      "am_source_class": "Amb",
+      "wt_plddt": 91.94
+    }
+  ],
+  "kras": [
+    {
+      "accession": "P01116",
+      "variant": "G12C",
+      "am_pathogenicity": "0.9975",
+      "am_source_class": "LPath",
+      "wt_plddt": 93.94
+    },
+    {
+      "accession": "P01116",
+      "variant": "G12D",
+      "am_pathogenicity": "0.9984",
+      "am_source_class": "LPath",
+      "wt_plddt": 93.94
+    },
+    {
+      "accession": "P01116",
+      "variant": "G13D",
+      "am_pathogenicity": "0.998",
+      "am_source_class": "LPath",
+      "wt_plddt": 94.06
+    },
+    {
+      "accession": "P01116",
+      "variant": "Q61H",
+      "am_pathogenicity": "0.9977",
+      "am_source_class": "LPath",
+      "wt_plddt": 79.12
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+accession,variant,am_pathogenicity,am_source_class,wt_plddt
+P04637,R175H,0.9857,LPath,96.62
+P04637,R248W,0.9968,LPath,97.25
+P04637,G245S,0.9732,LPath,94.81
+P04637,S96A,0.0705,LBen,91.94
+P04637,S96H,0.5035,Amb,91.94

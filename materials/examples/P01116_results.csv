@@ -1,0 +1,5 @@
+accession,variant,am_pathogenicity,am_source_class,wt_plddt
+P01116,G12C,0.9975,LPath,93.94
+P01116,G12D,0.9984,LPath,93.94
+P01116,G13D,0.998,LPath,94.06
+P01116,Q61H,0.9977,LPath,79.12
